@@ -24,3 +24,34 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Slot-machine reel: each new quote slides up from below */
+@keyframes slot-up {
+  0% {
+    transform: translateY(70%);
+    opacity: 0.2;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Bounce-in when the reel stops */
+@keyframes reveal-bounce {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translateY(12px);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1.04) translateY(-4px);
+  }
+  70% {
+    transform: scale(0.98) translateY(2px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
